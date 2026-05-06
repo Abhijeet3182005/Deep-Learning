@@ -1,0 +1,14 @@
+# Ignore datasets
+data/
+
+# Ignore models
+*.pth
+*.onnx
+*.onnx.data
+
+# Ignore cache
+__pycache__/
+*.pyc
+
+# Ignore virtual env
+venv/
