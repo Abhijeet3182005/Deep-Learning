@@ -1,0 +1,26 @@
+# ============================================================
+# requirements.txt
+# Python 3.10 compatible — CPU only
+# ============================================================
+
+# Deep learning framework
+torch==2.2.2
+torchvision==0.17.2
+
+# ONNX export + validation
+onnx==1.16.0
+
+# ONNX Runtime inference (CPU build — smaller & no GPU needed)
+onnxruntime==1.18.0
+
+# Web app
+streamlit==1.35.0
+
+# Numerics — pinned to avoid torch/onnxruntime conflicts
+numpy==1.26.4
+
+# Image handling (PIL)
+Pillow==10.3.0
+
+# Required by Streamlit's chart helpers
+pandas==2.2.2
