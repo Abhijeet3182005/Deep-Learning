@@ -1,0 +1,15 @@
+# Ignore datasets
+*.tar.gz
+data/
+
+# Ignore models
+*.pth
+*.onnx
+*.onnx.data
+
+# Ignore environment
+venv/
+
+# Ignore cache
+__pycache__/
+*.pyc
